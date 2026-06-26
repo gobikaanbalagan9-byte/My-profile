@@ -1,0 +1,64 @@
+
+.pro{
+    
+    background-color: brown;
+    color: beige;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    padding: 10px;
+    border: 3px;
+    border-style: double;
+    border-color: black;
+    
+
+}
+h2{
+    background-color: azure;
+    
+    font-family: Arial, Helvetica, sans-serif;
+}
+.demo{
+    background-color:azure;
+    padding: 5px;
+    font-family: 'Times New Roman', Times, serif;
+    border-style: solid;
+    border: 
+
+    
+    
+
+}
+.demo1{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: azure;
+}
+ul{
+    border-style: solid;
+    padding: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.demo2{
+    background-color: azure;
+   border-style: solid;
+   padding: 10px;
+}
+.demo3{
+    text-align: center;
+    padding: 40px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+}
+button:hover{
+    cursor: pointer;
+    background-color: darkred;
+    color: blanchedalmond;
+}
+button{
+    padding: 20px;
+    font-size: 15px;
+    background-color: deepskyblue;
+}
+
+
+
+
+
